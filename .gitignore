@@ -3,5 +3,6 @@
 out/
 node_modules/
 dist/
+opel-catalogue.zip
 .DS_Store
 data-review/netlify_build/

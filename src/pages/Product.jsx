@@ -46,6 +46,7 @@ export default function Product() {
           <p className="text-xs font-bold uppercase tracking-widest text-brand">{category.label} · {type.label}</p>
           <h1 className="mt-2 text-3xl font-extrabold sm:text-4xl">{p.name}</h1>
           {p.model && <p className="mt-2 font-display text-2xl tracking-wide text-ink-muted">MODEL {p.model}{p.variant ? ` · ${p.variant}` : ''}</p>}
+          {p.description && <p className="mt-4 max-w-prose text-base leading-relaxed">{p.description}</p>}
           {p.power.length > 0 && (
             <ul className="mt-5 flex flex-wrap gap-2">
               {p.power.map((s) => <li key={s} className="bg-highlight px-3 py-1 text-sm font-bold">{s}</li>)}

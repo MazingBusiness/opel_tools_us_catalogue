@@ -5,6 +5,8 @@ const KEY = 'opel-units'
 const listeners = new Set()
 const read = () => (localStorage.getItem(KEY) === 'metric' ? 'metric' : 'us')
 
+export const hasUnitsChoice = () => localStorage.getItem(KEY) != null
+
 export function setUnits(u) {
   localStorage.setItem(KEY, u)
   listeners.forEach((l) => l())

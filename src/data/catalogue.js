@@ -1,5 +1,6 @@
 import raw from './products.json' with { type: 'json' }
 import { TYPES } from './types.js'
+import descriptions from './descriptions.json' with { type: 'json' }
 
 const SPEC_KEY_FIXES = { 'No-Load Speed': 'No Load Speed', 'Battery type': 'Battery Type' }
 
@@ -29,6 +30,7 @@ function normalize(p) {
     ...p,
     name: displayName(p.name),
     brochureName: p.name,
+    description: descriptions[p.id] ?? '',
     power: p.power ?? [],
     specs,
     specMap: Object.fromEntries(specs),
