@@ -2301,6 +2301,81 @@
     "page": 30
   },
   {
+    "id": "ratchet-lever-hoist",
+    "model": "",
+    "name": "Ratchet Lever Hoist",
+    "category": "LIFTING EQUIPMENTS",
+    "power": null,
+    "specs": {},
+    "table": {
+      "head": [
+        ["Capacity", "Lift"]
+      ],
+      "rows": [
+        ["0.75 Ton", "1.5 m"],
+        ["1 Ton", "1.5 m"],
+        ["1.5 Ton", "1.5 m"],
+        ["2 Ton", "1.5 m"],
+        ["3 Ton", "1.5 m"]
+      ]
+    },
+    "notes": [],
+    "images": [
+      "ratchet-lever-hoist-0.webp"
+    ],
+    "page": 30
+  },
+  {
+    "id": "load-chain",
+    "model": "",
+    "name": "Load Chain",
+    "category": "LIFTING EQUIPMENTS",
+    "power": null,
+    "specs": {},
+    "table": {
+      "head": [
+        ["Size"]
+      ],
+      "rows": [
+        ["6 mm"],
+        ["8 mm"],
+        ["10 mm"],
+        ["12 mm"],
+        ["14 mm"]
+      ]
+    },
+    "notes": [],
+    "images": [
+      "load-chain-0.webp"
+    ],
+    "page": 30
+  },
+  {
+    "id": "5217",
+    "model": "5217",
+    "name": "Iron Stand For Clutch Winch",
+    "category": "LIFTING EQUIPMENTS",
+    "power": null,
+    "specs": {},
+    "table": {
+      "head": [
+        ["Weight", "Boom"]
+      ],
+      "rows": [
+        ["55 kg", "Telescopic Boom"],
+        ["55 kg", "Fix Boom"],
+        ["85 kg", "Fix Boom"]
+      ]
+    },
+    "notes": [],
+    "images": [
+      "5217-0.webp",
+      "5217-1.webp",
+      "5217-2.webp"
+    ],
+    "page": 30
+  },
+  {
     "id": "5343",
     "model": "5343",
     "name": "Mini Wire Rope Hoist",
@@ -2374,6 +2449,29 @@
     "page": 31
   },
   {
+    "id": "chain-saw",
+    "model": "",
+    "name": "Chain saw",
+    "category": "AGRICULTURE EQUIPMENTS",
+    "power": [
+      "78CC"
+    ],
+    "specs": {
+      "Rated Output": "2.4KW",
+      "Fuel Tank": "550ml",
+      "Engine Oil Tank": "260ml",
+      "Idling Speed": "2800-3200r/min",
+      "Guide Bar": "18\"(450mm) 22\"(550mm)"
+    },
+    "notes": [
+      "WITH DIGITAL POWER DISPLAY METER"
+    ],
+    "images": [
+      "chain-saw-0.webp"
+    ],
+    "page": 33
+  },
+  {
     "id": "5203",
     "model": "5203",
     "name": "Gasoline chain saw",
@@ -2393,6 +2491,28 @@
     ],
     "images": [
       "5203-0.webp"
+    ],
+    "page": 33
+  },
+  {
+    "id": "5318",
+    "model": "5318",
+    "name": "Gasoline Chainsaw 18\"/22\"",
+    "category": "AGRICULTURE EQUIPMENTS",
+    "power": [
+      "62CC"
+    ],
+    "specs": {
+      "Rated Voltage": "220V",
+      "Rated Frequency": "50Hz",
+      "Fuel Tank": "550ml",
+      "Oil Tank": "260ml",
+      "No Load Speed": "2800-3200r/min",
+      "Guide Bar": "18\"(450mm) 22\"(550mm)"
+    },
+    "notes": [],
+    "images": [
+      "5318-0.webp"
     ],
     "page": 33
   },
@@ -3287,8 +3407,8 @@
     "source": "construction-2026"
   },
   {
-    "id": "RB32-B2000W",
-    "model": "RB32-B2000W",
+    "id": "RB28",
+    "model": "RB28",
     "name": "Portable Bar Bender",
     "category": "CONSTRUCTION EQUIPMENT",
     "power": [
@@ -3303,15 +3423,15 @@
     },
     "notes": [],
     "images": [
-      "RB32-B2000W-0.webp"
+      "RB28-0.webp"
     ],
     "page": 9,
-    "refModel": "RB32",
+    "refModel": "RB28",
     "source": "construction-2026"
   },
   {
-    "id": "RB32-B2500W",
-    "model": "RB32-B2500W",
+    "id": "RB32",
+    "model": "RB32",
     "name": "Portable Bar Bender",
     "category": "CONSTRUCTION EQUIPMENT",
     "power": [
@@ -3326,15 +3446,15 @@
     },
     "notes": [],
     "images": [
-      "RB32-B2500W-0.webp"
+      "RB32-0.webp"
     ],
     "page": 9,
     "refModel": "RB32",
     "source": "construction-2026"
   },
   {
-    "id": "RB32-C2000W",
-    "model": "RB32-C2000W",
+    "id": "RC28",
+    "model": "RC28",
     "name": "Portable Bar Cutter",
     "category": "CONSTRUCTION EQUIPMENT",
     "power": [
@@ -3349,15 +3469,15 @@
     },
     "notes": [],
     "images": [
-      "RB32-C2000W-0.webp"
+      "RC28-0.webp"
     ],
     "page": 9,
-    "refModel": "RB32",
+    "refModel": "RC28",
     "source": "construction-2026"
   },
   {
-    "id": "RB32-C2500W",
-    "model": "RB32-C2500W",
+    "id": "RC32",
+    "model": "RC32",
     "name": "Portable Bar Cutter",
     "category": "CONSTRUCTION EQUIPMENT",
     "power": [
@@ -3372,10 +3492,10 @@
     },
     "notes": [],
     "images": [
-      "RB32-C2500W-0.webp"
+      "RC32-0.webp"
     ],
     "page": 9,
-    "refModel": "RB32",
+    "refModel": "RC32",
     "source": "construction-2026"
   },
   {
@@ -4282,6 +4402,34 @@
     ],
     "page": 29,
     "refModel": "Q500A",
+    "source": "construction-2026"
+  },
+  {
+    "id": "5390",
+    "model": "5390",
+    "name": "Gasoline Portable 2 in 1 Concrete Cutter",
+    "category": "CONSTRUCTION EQUIPMENT",
+    "power": [
+      "74CC"
+    ],
+    "specs": {
+      "Engine type": "Air-cooled, 2-stroke, single",
+      "Displacement": "74CC",
+      "Rated output power": "3.5Kw(4.8HP)",
+      "Blade diameter": "350mm",
+      "Max. cutting depth": "125mm",
+      "Fuel tank capacity": "1100ml",
+      "W/O blade weight": "11Kg",
+      "G.W/N.W": "14-15Kg"
+    },
+    "notes": [
+      "With detachable stand",
+      "Detachable model"
+    ],
+    "images": [
+      "5390-0.webp"
+    ],
+    "page": 30,
     "source": "construction-2026"
   },
   {

@@ -63,12 +63,12 @@ export default function Home() {
       <section className="bg-surface-muted py-14">
         <div className="container-page">
           <h2 className="font-display text-4xl uppercase">Popular in {hero.label}</h2>
-          <ul className="mt-8 flex flex-wrap gap-3">
+          <ul className="mt-8 grid grid-cols-2 gap-3 md:flex md:flex-wrap">
             {hero.types.map((t) => (
-              <li key={t.slug}>
-                <Link to={typePath(t)} className="flex items-center gap-3 rounded-full border border-line bg-white py-1.5 pl-1.5 pr-5 text-sm font-bold hover:border-brand hover:text-brand">
-                  <img src={productImage(t.products[0].images[0])} alt="" className="size-9 rounded-full bg-surface-muted object-contain p-1" />
-                  {t.label}
+              <li key={t.slug} className="min-w-0">
+                <Link to={typePath(t)} className="flex h-full w-full items-center gap-2.5 rounded-full border border-line bg-white py-1.5 pl-1.5 pr-3 text-sm font-bold leading-tight hover:border-brand hover:text-brand md:w-auto md:gap-3 md:pr-5">
+                  <img src={productImage(t.products[0].images[0])} alt="" className="size-9 shrink-0 rounded-full bg-surface-muted object-contain p-1" />
+                  <span className="min-w-0">{t.label}</span>
                 </Link>
               </li>
             ))}

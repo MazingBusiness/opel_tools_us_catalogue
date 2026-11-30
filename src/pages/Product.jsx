@@ -46,7 +46,6 @@ export default function Product() {
           <p className="text-xs font-bold uppercase tracking-widest text-brand">{category.label} · {type.label}</p>
           <h1 className="mt-2 text-3xl font-extrabold sm:text-4xl">{p.name}</h1>
           {p.model && <p className="mt-2 font-display text-2xl tracking-wide text-ink-muted">MODEL {p.model}{p.variant ? ` · ${p.variant}` : ''}</p>}
-          {p.description && <p className="mt-4 max-w-prose text-base leading-relaxed">{p.description}</p>}
           {p.power.length > 0 && (
             <ul className="mt-5 flex flex-wrap gap-2">
               {p.power.map((s) => <li key={s} className="bg-highlight px-3 py-1 text-sm font-bold">{s}</li>)}
@@ -75,6 +74,17 @@ export default function Product() {
           {p.notes.length > 0 && <p className="mt-4 text-sm text-ink-muted">{p.notes.join(' · ')}</p>}
         </div>
       </div>
+
+      {p.description && (
+        <section className="mt-10 lg:mt-12">
+          <h2 className="border-b-2 border-ink pb-2 text-sm font-extrabold uppercase tracking-widest">Description</h2>
+          <div className="mt-4 space-y-3">
+            {p.description.split(/\n\n+/).map((para, i) => (
+              <p key={i} className="text-justify text-base leading-relaxed">{para}</p>
+            ))}
+          </div>
+        </section>
+      )}
 
       {p.table && (
         <section className="mt-10">
