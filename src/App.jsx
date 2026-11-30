@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Route, Routes, useLocation } from 'react-router-dom'
 import Header from './components/Header.jsx'
+import UnitsPrompt from './components/UnitsPrompt.jsx'
 import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
 import AllProducts from './pages/AllProducts.jsx'
@@ -25,6 +26,7 @@ export default function App() {
     <div className="flex min-h-screen flex-col">
       <ScrollToTop />
       <Header />
+      <UnitsPrompt />
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<Home />} />

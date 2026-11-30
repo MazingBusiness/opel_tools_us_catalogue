@@ -45,14 +45,18 @@ export default function SparePart() {
             <>
               {r.codes && <p className="mt-2 font-display text-2xl tracking-wide text-ink-muted">CODE {r.codes.join(' / ')}</p>}
               {r.features.length > 0 && (
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {r.features.map((f) => <li key={f} className="bg-highlight px-3 py-1 text-sm font-bold">{f.replace(/\.$/, '')}</li>)}
+                <ul className="mt-5 grid grid-cols-2 gap-2 md:flex md:flex-wrap">
+                  {r.features.map((f) => (
+                    <li key={f} className="flex min-w-0 items-center bg-highlight px-3 py-1 text-sm font-bold leading-tight md:w-auto">{f.replace(/\.$/, '')}</li>
+                  ))}
                 </ul>
               )}
               {r.fitsModels.length > 0 && <section className="mt-8">
                 <h2 className={heading}>Fits these models ({r.fitsModels.length})</h2>
-                <ul className="mt-3 flex flex-wrap gap-2 text-sm">
-                  {r.fitsModels.map((m) => <li key={m} className="rounded border border-line px-3 py-1.5 font-semibold">{m}</li>)}
+                <ul className="mt-3 grid grid-cols-3 gap-2 md:flex md:flex-wrap">
+                  {r.fitsModels.map((m) => (
+                    <li key={m} className="flex min-w-0 items-center justify-center rounded border border-line px-2 py-1.5 text-center text-sm font-semibold leading-tight md:w-auto md:px-3">{m}</li>
+                  ))}
                 </ul>
               </section>}
             </>
